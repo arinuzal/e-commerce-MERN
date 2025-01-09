@@ -6,3 +6,8 @@
 .nav-link:hover {
   color: darkblue;
 }
+.swiper-slide img {
+  width: 100%; /* Gambar memenuhi lebar slide */
+  height: 400px; /* Tetapkan tinggi yang sama untuk semua gambar */
+  object-fit: cover; /* Memotong gambar agar sesuai dengan ukuran yang ditentukan */
+}

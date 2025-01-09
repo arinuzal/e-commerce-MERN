@@ -3,7 +3,7 @@
 // import Product from "./Product";
 import { Link } from "react-router-dom";
 
-const HomePage = () => {
+const AboutPage = () => {
   // const [products, setProducts] = useState([]);
 
   // useEffect(() => {
@@ -74,34 +74,34 @@ const HomePage = () => {
       </header>
 
       <main>
-        <section className="flex flex-col justify-center items-center h-screen gap-4">
-          <h1 className="text-5xl">Ramjek, the drivers of change</h1>
-          <button className="bg-green-500 rounded-full p-2 px-3">
+        <section className="bg-slate-800 flex flex-col justify-center items-center h-screen gap-4">
+          <h1 className="text-5xl text-white">Ramjek, the drivers of change</h1>
+          <button className="bg-green-700 text-white rounded-full p-3 px-6 font-bold">
             Explore Careers
           </button>
         </section>
 
         <section className="bg-white flex rounded-tl-[6rem] rounded-tr-[6rem] flex-col justify-center items-center h-full">
-          <div className="flex gap-10 p-32">
-            <div className="items-center">
+          <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-10 p-32">
+            <div className="w-64">
               <h1 className="font-bold text-2xl">Fortune favorite</h1>
               <h2>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h2>
             </div>
-            <div>
+            <div className="w-64">
               <h1 className="font-bold text-2xl">$7.1 b contribution</h1>
               <h2>
                 Maecenas aliquet condimentum lorem, vel malesuada massa aliquam
                 eget.
               </h2>
             </div>
-            <div>
+            <div className="w-64">
               <h1 className="font-bold text-2xl">Tonne times greener</h1>
               <h2>
                 Donec aliquam nulla fringilla libero fringilla, eget fringilla
                 mi dapibus. Proin a auctor tortor.
               </h2>
             </div>
-            <div>
+            <div className="w-64">
               <h1 className="font-bold text-2xl">Digitising merchants</h1>
               <h2>
                 lorem lobortis quis. Suspendisse erat diam, semper ac leo nec,
@@ -109,57 +109,41 @@ const HomePage = () => {
               </h2>
             </div>
           </div>
-          <div className="flex flex-col justify-center items items-center gap-4">
-            <h1 className="text-5xl">We scale like a dream</h1>
-            <button className="bg-green-500 rounded-full p-2 px-3">
+          <div className="flex flex-col justify-center items-center gap-4">
+            <h1 className="text-5xl font-bold">We scale like a dream</h1>
+            <button className="bg-green-700 text-white rounded-full p-3 px-6 font-bold">
               Scale with us
             </button>
           </div>
 
           <div className="flex gap-12 mb-12">
-            <div className="p-12 bg-yellow-400 rounded-3xl flex flex-col justify-center items items-center mt-24 gap-4">
+            <div className="p-12 bg-red-500 shadow-cool rounded-3xl flex flex-col justify-center items-center mt-24 gap-4">
               <div className="">
                 <h1 className="text-3xl font-bold">190</h1>
                 <h1 className="text-3xl font-bold">million+</h1>
                 <h1 className="text-md mt-4">app downloads</h1>
                 <h1 className="text-md">since 2015</h1>
               </div>
-              <button className="bg-green-500 rounded-full p-2 px-3">
-                Scale with us
-              </button>
             </div>
-            <div className="p-12 bg-yellow-400 rounded-3xl flex flex-col justify-center items items-center mt-24 gap-4">
+            <div className="p-12 bg-yellow-500 shadow-cool rounded-3xl flex flex-col justify-center items-center mt-24 gap-4">
               <div className="">
-                <h1 className="text-3xl font-bold">190</h1>
+                <h1 className="text-3xl font-bold">2</h1>
                 <h1 className="text-3xl font-bold">million+</h1>
-                <h1 className="text-md mt-4">app downloads</h1>
-                <h1 className="text-md">since 2015</h1>
+                <h1 className="text-md mt-4">driver partners</h1>
               </div>
-              <button className="bg-green-500 rounded-full p-2 px-3">
-                Scale with us
-              </button>
             </div>
-            <div className="p-12 bg-yellow-400 rounded-3xl flex flex-col justify-center items items-center mt-24 gap-4">
+            <div className="p-12 bg-blue-500 shadow-cool rounded-3xl flex flex-col justify-center items-center mt-24 gap-4">
               <div className="">
-                <h1 className="text-3xl font-bold">190</h1>
-                <h1 className="text-3xl font-bold">million+</h1>
-                <h1 className="text-md mt-4">app downloads</h1>
-                <h1 className="text-md">since 2015</h1>
+                <h1 className="text-3xl font-bold">900.000+</h1>
+                <h1 className="text-md mt-4">GoFood merchants</h1>
               </div>
-              <button className="bg-green-500 rounded-full p-2 px-3">
-                Scale with us
-              </button>
             </div>
-            <div className="p-12 bg-yellow-400 rounded-3xl flex flex-col justify-center items items-center mt-24 gap-4">
+            <div className="p-12 bg-violet-500 shadow-cool rounded-3xl flex flex-col justify-center items-center mt-24 gap-4">
               <div className="">
-                <h1 className="text-3xl font-bold">190</h1>
-                <h1 className="text-3xl font-bold">million+</h1>
-                <h1 className="text-md mt-4">app downloads</h1>
-                <h1 className="text-md">since 2015</h1>
+                <h1 className="text-3xl font-bold">2.448x</h1>
+                <h1 className="text-md mt-4">jump in downloads</h1>
+                <h1 className="text-md ">from 2015 to 2020</h1>
               </div>
-              <button className="bg-green-500 rounded-full p-2 px-3">
-                Scale with us
-              </button>
             </div>
           </div>
         </section>
@@ -170,4 +154,4 @@ const HomePage = () => {
   );
 };
 
-export default HomePage;
+export default AboutPage;
