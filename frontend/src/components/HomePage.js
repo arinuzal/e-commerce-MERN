@@ -22,7 +22,7 @@ const HomePage = () => {
               alt="Ramjek Logo"
               className="mr-1 w-8 h-8 inline rounded-full"
             />
-            <span className="font-bold">RamBuy</span>
+            <span className="font-bold">KlikStore</span>
           </Link>
           <nav className="space-x-4 text-lg flex items-center">
             <Link to="/" className="hover:text-blue-500">
@@ -54,12 +54,12 @@ const HomePage = () => {
               />
               <span className="absolute left-3 top-2 text-gray-500">🔍</span>
             </div>
-            <button className="border border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white rounded-full p-2 px-4 font-bold">
+            <Link to="login" className="border border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white rounded-full p-2 px-4 font-bold">
               Masuk
-            </button>
-            <button className="bg-green-500 text-white hover:bg-green-700 rounded-full p-2 px-4 font-bold">
+            </Link>
+            <Link to="register" className="bg-green-500 text-white hover:bg-green-700 rounded-full p-2 px-4 font-bold">
               Daftar
-            </button>
+            </Link>
           </nav>
         </div>
       </header>
