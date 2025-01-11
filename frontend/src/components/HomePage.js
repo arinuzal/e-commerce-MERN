@@ -15,7 +15,7 @@ const HomePage = () => {
         <div className="fixed z-50 flex justify-between bg-white p-4 w-full shadow-md">
           <Link
             to="/"
-            className="text-gray-800 hover:text-blue-500 text-2xl gap-2 flex items-center"
+            className="text-gray-800 hover:text-blue-800 text-2xl gap-2 flex items-center"
           >
             <img
               src="/images/logo.png"
@@ -27,10 +27,10 @@ const HomePage = () => {
             <span className="font-bold">KlikStore</span>
           </Link>
           <nav className="space-x-4 text-lg flex items-center">
-            <Link to="/" className="hover:text-blue-500">
+            <Link to="/" className="hover:text-blue-600">
               Home
             </Link>
-            <Link to="/products" className="hover:text-blue-500">
+            <Link to="/products" className="hover:text-blue-600">
               Products
             </Link>
             <Link
@@ -40,7 +40,7 @@ const HomePage = () => {
               <span>Promo</span>
               <span>🎉</span>
             </Link>
-            <Link to="/about" className="hover:text-blue-500">
+            <Link to="/about" className="hover:text-blue-600">
               Tentang Kami
             </Link>
             <div className="relative">
@@ -52,14 +52,14 @@ const HomePage = () => {
                 id="search"
                 name="query"
                 placeholder="Cari produk..."
-                className="border border-gray-300 rounded-full p-2 pl-10 w-64 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="border border-gray-300 rounded-full p-2 pl-10 w-64 focus:outline-none focus:ring-2 focus:ring-blue-800"
               />
               <span className="absolute left-3 top-2 text-gray-500">🔍</span>
             </div>
-            <Link to="login" className="border border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white rounded-full p-2 px-4 font-bold">
+            <Link to="login" className="border border-blue-500 text-blue-800 hover:bg-blue-600 hover:text-white rounded-full p-2 px-4 font-bold">
               Masuk
             </Link>
-            <Link to="register" className="bg-green-500 text-white hover:bg-green-700 rounded-full p-2 px-4 font-bold">
+            <Link to="register" className="bg-green-800 text-white hover:bg-green-600 rounded-full p-2 px-4 font-bold">
               Daftar
             </Link>
           </nav>
@@ -100,7 +100,7 @@ const HomePage = () => {
           </Swiper>
         </section>
         <section className="p-12 bg-white">
-          <h1 className="text-3xl font-bold text-blue-500 pb-4">Kategori</h1>
+          <h1 className="text-3xl font-bold text-blue-800 pb-4">Kategori</h1>
           <div className="grid grid-cols-4 gap-6">
             {["Handphone", "Komputer", "Fashion", "Elektronik"].map(
               (kategori, idx) => (
@@ -116,7 +116,7 @@ const HomePage = () => {
           </div>
         </section>
         <section className="p-12 bg-gray-50">
-          <h1 className="text-3xl font-bold text-blue-500 pb-4">
+          <h1 className="text-3xl font-bold text-blue-800 pb-4">
             Products & Recommended
           </h1>
           <div className="grid grid-cols-4 gap-6">
@@ -133,13 +133,13 @@ const HomePage = () => {
             )}
           </div>
           <div className="flex justify-center items-center pt-10">
-            <button className="bg-blue-500 text-white rounded-full py-2 px-6 font-bold hover:bg-blue-700">
+            <button className="bg-blue-800 text-white rounded-full py-2 px-6 font-bold hover:bg-blue-600">
               Lihat Semua Produk ▶️
             </button>
           </div>
         </section>
       </main>
-      <footer className="bg-blue-500 text-white py-6">
+      <footer className="bg-blue-800 text-white py-6">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="pl-12">
             <h1>Ramjek adalah platform e-commerce...</h1>

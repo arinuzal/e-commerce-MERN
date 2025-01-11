@@ -5,7 +5,7 @@ const LoginPage = () => {
     <>
       <header>
         <div className="flex justify-center items-center p-10">
-          <h1 className="text-4xl font-bold text-blue-500">KlikStore</h1>
+          <h1 className="text-4xl font-bold text-blue-800">KlikStore</h1>
         </div>
       </header>
       <main>
@@ -28,7 +28,7 @@ const LoginPage = () => {
               className="border border-gray-300 rounded-lg p-2 pl-10 w-64 focus:outline-none focus:ring-2 focus:ring-blue-500"
             ></input>
             <br></br>
-            <button className="mb-6 w-64 bg-green-500 text-white hover:bg-green-700 rounded-lg p-2 px-4 font-bold">
+            <button className="mb-6 w-64 bg-green-800 text-white hover:bg-green-600 rounded-lg p-2 px-4 font-bold">
               Selanjutnya
             </button>
             <div className="flex justify-center items-center gap-4 pb-6">
@@ -36,17 +36,31 @@ const LoginPage = () => {
               <span className="text-sm text-gray-800">atau masuk dengan</span>
               <div className="w-14 h-[2px] bg-gray-300"></div>
             </div>
-            <button className="mb-2 w-64 text-gray-800 border border-gray-500 rounded-lg p-2 px-4 font-bold">
-              Scan Code QR
+            <button className="flex justify-center items-center mb-2 w-64 text-gray-800 border border-gray-500 rounded-lg p-2 px-4 font-bold">
+              <img
+                src="/images/logoFacebook.webp"
+                alt="logo"
+                className="object-cover mr-1 inline rounded-full"
+                width={20}
+                height={20}
+              />
+              Facebook
             </button>
-            <button className="mb-2 w-64 text-gray-800 border border-gray-500 rounded-lg p-2 px-4 font-bold">
+            <button className="flex justify-center items-center mb-2 w-64 text-gray-800 border border-gray-500 rounded-lg p-2 px-4 font-bold">
+              <img
+                src="/images/logoGoogle.webp"
+                alt="logo"
+                className="object-cover mr-1 inline rounded-full"
+                width={20}
+                height={20}
+              />
               Google
             </button>
           </form>
         </div>
       </main>
       <footer>
-        <div className="text-center m-6">
+        <div className="text-center p-6">
           <p>
             © 2025 <span className="text-blue-500 font-bold">KlikStore</span> -
             All rights reserved
