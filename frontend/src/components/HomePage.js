@@ -18,9 +18,11 @@ const HomePage = () => {
             className="text-gray-800 hover:text-blue-500 text-2xl gap-2 flex items-center"
           >
             <img
-              src="/images/picture1.jpg"
-              alt="Ramjek Logo"
-              className="mr-1 w-8 h-8 inline rounded-full"
+              src="/images/logo.png"
+              alt="logo"
+              className="inline rounded-full"
+              width={50}
+              height={50}
             />
             <span className="font-bold">KlikStore</span>
           </Link>

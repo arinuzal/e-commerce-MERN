@@ -2,45 +2,21 @@ import { Link } from "react-router-dom";
 
 const LoginPage = () => {
   return (
-    <div className="flex flex-col justify-center items-center w-full h-screen gap-4">
+    <>
       <header>
-        <div className="flex justify-center items-center pb-10">
+        <div className="flex justify-center items-center p-10">
           <h1 className="text-4xl font-bold text-blue-500">KlikStore</h1>
         </div>
       </header>
       <main>
-        <div className="flex justify-between items-center gap-40">
-          <div className="flex justify-center items-center flex-col gap-3">
-            <img
-              src="/images/picture1.jpg"
-              alt="Ramjek Logo"
-              className="mr-1 w-64 h-64 inline rounded-full"
-            />
-            <h1 className="text-xl font-bold">
-              Jual Beli Mudah Hanya di KlikStore
-            </h1>
-            <h2 className="text-gray-800">
-              Gabung dan rasakan kemudahan bertransaksi di KlikStore
-            </h2>
-          </div>
+        <div className="flex justify-center items-center gap-40">
           <form className="flex justify-center items-center flex-col bg-gray-50 w-96 h-[400px] p-4 rounded-lg shadow-cool">
             <div className="flex flex-col justify-center items-center pb-6">
-              <h1 className="text-2xl font-bold">Login</h1>
-              <h2>
-                Sudah punya akun Tokopedia?
-                <Link to="/" className="text-green-800">
-                  {" "}
-                  Masuk
-                </Link>
-              </h2>
-            </div>
-            <button className="mb-6 w-64 text-gray-800 border border-gray-500 rounded-lg p-2 px-4 font-bold">
-              Google
-            </button>
-            <div className="flex justify-center items-center gap-4 pb-6">
-              <div className="w-24 h-[2px] bg-gray-300"></div>
-              <span>atau</span>
-              <div className="w-24 h-[2px] bg-gray-300"></div>
+              <h1 className="text-2xl font-bold">Masuk ke KlikStore</h1>
+              <Link to="/register" className="text-green-800">
+                {" "}
+                Daftar
+              </Link>
             </div>
             <label htmlFor="NoHp&E-mail"></label>
             <input
@@ -53,32 +29,31 @@ const LoginPage = () => {
             ></input>
             <br></br>
             <button className="mb-6 w-64 bg-green-500 text-white hover:bg-green-700 rounded-lg p-2 px-4 font-bold">
-              login
+              Selanjutnya
             </button>
-            <div className="text-center text-sm">
-              <h3>Dengan mendaftar, saya menyetujui</h3>
-              <h3>
-                <span className="text-green-800 font-bold">
-                  Syarat & Ketentuan
-                </span>{" "}
-                serta{" "}
-                <span className="text-green-800 font-bold">
-                  Kebijakan Privasi KlikStore.
-                </span>
-              </h3>
+            <div className="flex justify-center items-center gap-4 pb-6">
+              <div className="w-14 h-[2px] bg-gray-300"></div>
+              <span className="text-sm text-gray-800">atau masuk dengan</span>
+              <div className="w-14 h-[2px] bg-gray-300"></div>
             </div>
+            <button className="mb-2 w-64 text-gray-800 border border-gray-500 rounded-lg p-2 px-4 font-bold">
+              Scan Code QR
+            </button>
+            <button className="mb-2 w-64 text-gray-800 border border-gray-500 rounded-lg p-2 px-4 font-bold">
+              Google
+            </button>
           </form>
         </div>
       </main>
       <footer>
-        <div className="text-center mt-6">
+        <div className="text-center m-6">
           <p>
             © 2025 <span className="text-blue-500 font-bold">KlikStore</span> -
             All rights reserved
           </p>
         </div>
       </footer>
-    </div>
+    </>
   );
 };
 
