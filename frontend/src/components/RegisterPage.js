@@ -6,7 +6,7 @@ const RegisterPage = () => {
       <div className="flex justify-center items-center w-full h-screen">
         <main>
           <div className="flex justify-center items-center p-4">
-            <h1 className="text-4xl font-bold text-blue-800">KlikStore</h1>
+            <Link to="/" className="text-4xl font-bold text-blue-800">KlikStore</Link>
           </div>
           <div className="flex justify-between items-center gap-24">
             <div className="flex justify-center items-center flex-col gap-3">

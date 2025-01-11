@@ -21,8 +21,8 @@ const HomePage = () => {
               src="/images/logo.png"
               alt="logo"
               className="inline rounded-full"
-              width={50}
-              height={50}
+              width={40}
+              height={40}
             />
             <span className="font-bold">KlikStore</span>
           </Link>
@@ -78,7 +78,7 @@ const HomePage = () => {
           >
             <SwiperSlide>
               <img
-                src="/images/banner2.jpg"
+                src="/images/banner1.jpg"
                 alt="Banner 1"
                 className="rounded-lg shadow-lg"
               />
@@ -92,7 +92,7 @@ const HomePage = () => {
             </SwiperSlide>
             <SwiperSlide>
               <img
-                src="/images/banner2.jpg"
+                src="/images/banner3.jpg"
                 alt="Banner 3"
                 className="rounded-lg shadow-lg"
               />
@@ -106,7 +106,7 @@ const HomePage = () => {
               (kategori, idx) => (
                 <div
                   key={idx}
-                  className="bg-gray-50 p-6 shadow-md rounded-lg hover:bg-blue-500 hover:text-white cursor-pointer transition duration-300"
+                  className="bg-gray-50 p-6 shadow-md rounded-lg hover:bg-blue-600 hover:text-white cursor-pointer transition duration-300"
                 >
                   <h1 className="text-xl font-semibold">{kategori}</h1>
                   <p>4 Products</p>

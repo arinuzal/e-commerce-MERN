@@ -33,49 +33,53 @@ const AboutPage = () => {
     //   </div>
     // </div>
     <>
-      <header className="fixed flex justify-around bg-slate-900 p-5 w-full">
-        <Link to="/" className="nav-link text-2xl gap-2">
-          <img
-            src="/images/picture1.jpg"
-            alt="Ramjek Logo"
-            className="mr-2 w-8 h-8 inline rounded-full"
-          />
-          Ramjek
-        </Link>
-        <nav className="space-x-8 text-lg">
-          <Link to="/" className="nav-link text-xl">
-            Home
+      <header>
+        <div className="fixed flex justify-between items-center bg-white p-4 w-full">
+          <Link to="/" className="text-gray-800 hover:text-blue-800 text-2xl gap-2 flex items-center">
+            <img
+              src="/images/logo.png"
+              alt="logo"
+              className="inline rounded-full"
+              width={40}
+              height={40}
+            />
+            <span className="font-bold">KlikStore</span>
           </Link>
-          <Link to="/partner" className="nav-link">
-            Partner with us
-          </Link>
-          <Link to="/ramcorp" className="nav-link">
-            RamCorp
-          </Link>
-          <Link to="/careers" className="nav-link">
-            Careers
-          </Link>
-          <Link to="/company" className="nav-link">
-            Company
-          </Link>
-          <Link to="/products" className="nav-link">
-            Products
-          </Link>
-          <Link to="/blog" className="nav-link">
-            Blog
-          </Link>
-          <Link to="/help" className="nav-link">
-            Help
-          </Link>
-          <Link to="/en" className="nav-link">
-            EN
-          </Link>
-        </nav>
+          <nav className="space-x-8 text-lg">
+            <Link to="/" className="hover:text-blue-600">
+              Home
+            </Link>
+            <Link to="/partner" className="hover:text-blue-600">
+              Partner with us
+            </Link>
+            <Link to="/ramcorp" className="hover:text-blue-600">
+              RamCorp
+            </Link>
+            <Link to="/careers" className="hover:text-blue-600">
+              Careers
+            </Link>
+            <Link to="/company" className="hover:text-blue-600">
+              Company
+            </Link>
+            <Link to="/products" className="hover:text-blue-600">
+              Products
+            </Link>
+            <Link to="/blog" className="hover:text-blue-600">
+              Blog
+            </Link>
+            <Link to="/help" className="hover:text-blue-600">
+              Help
+            </Link>
+            <Link to="/en" className="hover:text-blue-600">
+              EN
+            </Link>
+          </nav>
+        </div>
       </header>
 
       <main>
-        <section className="bg-slate-800 flex flex-col justify-center items-center h-screen gap-4">
-          <h1 className="text-5xl text-white">Ramjek, the drivers of change</h1>
+        <section className="bg-black flex flex-col justify-center items-center h-screen gap-4">
+          <h1 className="text-5xl text-white">KlikStore, easy shopping, just click</h1>
           <button className="bg-green-700 text-white rounded-full p-3 px-6 font-bold">
             Explore Careers
           </button>
