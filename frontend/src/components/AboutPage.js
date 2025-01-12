@@ -49,16 +49,16 @@ const AboutPage = () => {
             <Link to="/" className="hover:text-blue-600">
               Beranda
             </Link>
-            <Link to="/partner" className="hover:text-blue-600">
+            <Link to="/about/our-story" className="hover:text-blue-600">
               Tentang kami
             </Link>
-            <Link to="/company" className="hover:text-blue-600">
+            <Link to="/about/company" className="hover:text-blue-600">
               Perusahaan
             </Link>
-            <Link to="/blog" className="hover:text-blue-600">
+            <Link to="/about/join-us" className="hover:text-blue-600">
               Bergabung dengan kami
             </Link>
-            <Link to="/help" className="hover:text-blue-600">
+            <Link to="/about/contact-us" className="hover:text-blue-600">
               Kontak
             </Link>
           </nav>

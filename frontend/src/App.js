@@ -7,6 +7,10 @@ import LoginPage from './components/LoginPage';
 import RegisterPage from './components/RegisterPage';
 import AboutPage from './components/AboutPage';
 import HomePage from './components/HomePage';
+import AboutUs from './components/AboutUs/AboutUs';
+import Company from './components/Company/Company';
+import JoinUs from './components/JoinUs/JoinUs';
+import Contact from './components/Contact/Contact';
 import './App.css';
 
 function App() {
@@ -20,6 +24,10 @@ function App() {
         <Route path="/product/:id" element={<Product />} />
         <Route path="/cart" element={<CartPage />} />
         <Route path="/checkout" element={<Checkout />} />
+        <Route path='/about/our-story' element={<AboutUs/>} />
+        <Route path='/about/company' element={<Company/>} />
+        <Route path='/about/join-us' element={<JoinUs/>} />
+        <Route path='/about/contact-us' element={<Contact/>} />
       </Routes>
     </Router>
   );
