@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 const LoginPage = () => {
   return (
-    <>
+    <div className="bg-white">
       <header>
         <div className="flex justify-center items-center p-10">
           <Link to="/" className="text-4xl font-bold text-blue-800">KlikStore</Link>
@@ -67,7 +67,7 @@ const LoginPage = () => {
           </p>
         </div>
       </footer>
-    </>
+    </div>
   );
 };
 

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 const RegisterPage = () => {
   return (
-    <div>
+    <div className="bg-white">
       <div className="flex justify-center items-center w-full h-screen">
         <main>
           <div className="flex justify-center items-center p-4">

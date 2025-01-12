@@ -34,7 +34,7 @@ const AboutPage = () => {
     // </div>
     <>
       <header>
-        <div className="fixed flex justify-between items-center bg-white p-4 w-full">
+        <div className="fixed flex justify-between items-center bg-white p-4 w-full shadow-md">
           <Link to="/" className="text-gray-800 hover:text-blue-800 text-2xl gap-2 flex items-center">
             <img
               src="/images/logo.png"
@@ -45,33 +45,21 @@ const AboutPage = () => {
             />
             <span className="font-bold">KlikStore</span>
           </Link>
-          <nav className="space-x-8 text-lg">
+          <nav className="space-x-8 text-lg mr-8">
             <Link to="/" className="hover:text-blue-600">
-              Home
+              Beranda
             </Link>
             <Link to="/partner" className="hover:text-blue-600">
-              Partner with us
-            </Link>
-            <Link to="/ramcorp" className="hover:text-blue-600">
-              RamCorp
-            </Link>
-            <Link to="/careers" className="hover:text-blue-600">
-              Careers
+              Tentang kami
             </Link>
             <Link to="/company" className="hover:text-blue-600">
-              Company
-            </Link>
-            <Link to="/products" className="hover:text-blue-600">
-              Products
+              Perusahaan
             </Link>
             <Link to="/blog" className="hover:text-blue-600">
-              Blog
+              Bergabung dengan kami
             </Link>
             <Link to="/help" className="hover:text-blue-600">
-              Help
-            </Link>
-            <Link to="/en" className="hover:text-blue-600">
-              EN
+              Kontak
             </Link>
           </nav>
         </div>
@@ -133,20 +121,20 @@ const AboutPage = () => {
               <div className="">
                 <h1 className="text-3xl font-bold">2</h1>
                 <h1 className="text-3xl font-bold">million+</h1>
-                <h1 className="text-md mt-4">driver partners</h1>
+                <h1 className="text-md mt-4">partners</h1>
               </div>
             </div>
             <div className="p-12 bg-blue-500 shadow-cool rounded-3xl flex flex-col justify-center items-center mt-24 gap-4">
               <div className="">
                 <h1 className="text-3xl font-bold">900.000+</h1>
-                <h1 className="text-md mt-4">GoFood merchants</h1>
+                <h1 className="text-md mt-4">merchants</h1>
               </div>
             </div>
             <div className="p-12 bg-violet-500 shadow-cool rounded-3xl flex flex-col justify-center items-center mt-24 gap-4">
               <div className="">
                 <h1 className="text-3xl font-bold">2.448x</h1>
                 <h1 className="text-md mt-4">jump in downloads</h1>
-                <h1 className="text-md ">from 2015 to 2020</h1>
+                <h1 className="text-md ">from 2024 to 2025</h1>
               </div>
             </div>
           </div>

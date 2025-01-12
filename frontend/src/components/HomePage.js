@@ -28,10 +28,10 @@ const HomePage = () => {
           </Link>
           <nav className="space-x-4 text-lg flex items-center">
             <Link to="/" className="hover:text-blue-600">
-              Home
+              Beranda
             </Link>
             <Link to="/products" className="hover:text-blue-600">
-              Products
+              Produk
             </Link>
             <Link
               to="/promo"
@@ -117,7 +117,7 @@ const HomePage = () => {
         </section>
         <section className="p-12 bg-gray-50">
           <h1 className="text-3xl font-bold text-blue-800 pb-4">
-            Products & Recommended
+            Rekomendasi
           </h1>
           <div className="grid grid-cols-4 gap-6">
             {["Samsung A9", "Laptop ROG", "Baju Erigo", "TV keren"].map(
@@ -142,7 +142,7 @@ const HomePage = () => {
       <footer className="bg-blue-800 text-white py-6">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="pl-12">
-            <h1>Ramjek adalah platform e-commerce...</h1>
+            <h1>KlikStore adalah platform e-commerce</h1>
             <p>Email: cs@example.com</p>
           </div>
           <div className="pr-12">
@@ -151,7 +151,7 @@ const HomePage = () => {
           </div>
         </div>
         <div className="text-center mt-6">
-          <p>© 2025 Ramjek - All rights reserved</p>
+          <p>© 2025 KlikStore - All rights reserved</p>
         </div>
       </footer>
     </>
