@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 import Product from './components/Product';
+import Promo from './components/Promo/Promo';
 import CartPage from './components/CartPage';
 import Checkout from './components/Checkout';
 import LoginPage from './components/LoginPage';
@@ -22,6 +23,7 @@ function App() {
         <Route path="/login" element={<LoginPage/>} />
         <Route path="/register" element={<RegisterPage/>} />
         <Route path="/product/:id" element={<Product />} />
+        <Route path="/promo" element={<Promo />} />
         <Route path="/cart" element={<CartPage />} />
         <Route path="/checkout" element={<Checkout />} />
         <Route path='/about/our-story' element={<AboutUs/>} />
