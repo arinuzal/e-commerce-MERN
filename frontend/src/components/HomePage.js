@@ -8,9 +8,40 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "swiper/css/scrollbar";
 
+import React, { useState, useEffect } from "react";
+import axios from "axios";
+import Product from "./Product";
+
 const HomePage = () => {
+  const [products, setProducts] = useState([]);
+  console.log(products);
+  useEffect(() => {
+    const fetchProducts = async () => {
+      try {
+        const { data } = await axios.get("http://localhost:5000/api/products");
+        setProducts(data);
+        console.log(data);
+      } catch (err) {
+        console.error("Error fetching products:", err);
+      }
+    };
+
+    fetchProducts();
+  }, []);
   return (
     <>
+      {/* <div>
+        <h1>Products</h1>
+        <div>
+          {products.length > 0 ? (
+            products.map((product) => (
+              <Product key={product._id} product={product} />
+            ))
+          ) : (
+            <p>Loading products...</p>
+          )}
+        </div>
+      </div> */}
       <header>
         <div className="fixed z-50 flex justify-between bg-white p-4 w-full shadow-md">
           <Link
@@ -56,10 +87,16 @@ const HomePage = () => {
               />
               <span className="absolute left-3 top-2 text-gray-500">🔍</span>
             </div>
-            <Link to="login" className="border border-blue-500 text-blue-800 hover:bg-blue-600 hover:text-white rounded-full p-2 px-4 font-bold">
+            <Link
+              to="login"
+              className="border border-blue-500 text-blue-800 hover:bg-blue-600 hover:text-white rounded-full p-2 px-4 font-bold"
+            >
               Masuk
             </Link>
-            <Link to="register" className="bg-green-800 text-white hover:bg-green-600 rounded-full p-2 px-4 font-bold">
+            <Link
+              to="register"
+              className="bg-green-800 text-white hover:bg-green-600 rounded-full p-2 px-4 font-bold"
+            >
               Daftar
             </Link>
           </nav>
@@ -116,18 +153,17 @@ const HomePage = () => {
           </div>
         </section>
         <section className="p-12 bg-gray-50">
-          <h1 className="text-3xl font-bold text-blue-800 pb-4">
-            Rekomendasi
-          </h1>
+          <h1 className="text-3xl font-bold text-blue-800 pb-4">Rekomendasi</h1>
           <div className="grid grid-cols-4 gap-6">
-            {["Samsung A9", "Laptop ROG", "Baju Erigo", "TV keren"].map(
+            {products.map(
               (product, idx) => (
                 <div
                   key={idx}
                   className="bg-white p-6 shadow-md rounded-lg hover:shadow-xl cursor-pointer transition duration-300"
                 >
-                  <h1 className="text-xl font-semibold">{product}</h1>
-                  <p>Best Seller</p>
+                  {/* <h1 className="text-xl font-semibold">{product}</h1> */}
+                  <Product key={product._id} product={product}/>
+                  {/* <p>Best Seller</p> */}
                 </div>
               )
             )}

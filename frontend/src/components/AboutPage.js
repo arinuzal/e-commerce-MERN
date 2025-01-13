@@ -1,37 +1,7 @@
-// import React, { useState, useEffect } from "react";
-// import axios from "axios";
-// import Product from "./Product";
 import Navbar from "./Navbar/Navbar";
 
 const AboutPage = () => {
-  // const [products, setProducts] = useState([]);
-
-  // useEffect(() => {
-  //   const fetchProducts = async () => {
-  //     try {
-  //       const { data } = await axios.get("http://localhost:5000/api/products");
-  //       setProducts(data);
-  //     } catch (err) {
-  //       console.error("Error fetching products:", err);
-  //     }
-  //   };
-
-  //   fetchProducts();
-  // }, []);
-
   return (
-    // <div>
-    //   <h1>Products</h1>
-    //   <div>
-    //     {products.length > 0 ? (
-    //       products.map((product) => (
-    //         <Product key={product._id} product={product} />
-    //       ))
-    //     ) : (
-    //       <p>Loading products...</p>
-    //     )}
-    //   </div>
-    // </div>
     <>
       <header>
         <Navbar />

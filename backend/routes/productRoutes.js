@@ -16,6 +16,7 @@ router.post('/', async (req, res) => {
   try {
     const savedProduct = await product.save();
     res.status(201).json(savedProduct);
+    console.log(savedProduct)
   } catch (err) {
     res.status(400).json({ message: err.message });
   }
