@@ -19,7 +19,7 @@ const Products = () => {
     fetchProducts();
   }, []);
   return (
-    <div className="bg-white h-screen">
+    <div className="bg-white h-auto">
       <header>
         <div className="fixed z-50 flex justify-between bg-white p-4 w-full shadow-md">
           <Link
@@ -95,7 +95,7 @@ const Products = () => {
         </section>
       </main>
 
-      <footer className="absolute bottom-0 w-full bg-blue-800 text-white py-6">
+      <footer className="bg-blue-800 text-white py-6">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="pl-12">
             <h1>KlikStore adalah platform e-commerce</h1>
