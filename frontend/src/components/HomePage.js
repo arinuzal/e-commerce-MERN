@@ -30,18 +30,6 @@ const HomePage = () => {
   }, []);
   return (
     <>
-      {/* <div>
-        <h1>Products</h1>
-        <div>
-          {products.length > 0 ? (
-            products.map((product) => (
-              <Product key={product._id} product={product} />
-            ))
-          ) : (
-            <p>Loading products...</p>
-          )}
-        </div>
-      </div> */}
       <header>
         <div className="fixed z-50 flex justify-between bg-white p-4 w-full shadow-md">
           <Link
@@ -161,17 +149,15 @@ const HomePage = () => {
                   key={idx}
                   className="bg-white p-6 shadow-md rounded-lg hover:shadow-xl cursor-pointer transition duration-300"
                 >
-                  {/* <h1 className="text-xl font-semibold">{product}</h1> */}
                   <Product key={product._id} product={product}/>
-                  {/* <p>Best Seller</p> */}
                 </div>
               )
             )}
           </div>
           <div className="flex justify-center items-center pt-10">
-            <button className="bg-blue-800 text-white rounded-full py-2 px-6 font-bold hover:bg-blue-600">
+            <Link to="/products" className="bg-blue-800 text-white rounded-full py-2 px-6 font-bold hover:bg-blue-600">
               Lihat Semua Produk ▶️
-            </button>
+            </Link>
           </div>
         </section>
       </main>

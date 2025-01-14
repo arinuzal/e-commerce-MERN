@@ -1,8 +1,30 @@
-const express = require('express');
-const Product = require('../models/product');
+const express = require("express");
+const Product = require("../models/product");
 const router = express.Router();
+const dotenv = require("dotenv");
+const cloudinary = require("cloudinary").v2;
+const { CloudinaryStorage } = require("multer-storage-cloudinary");
+const multer = require("multer");
 
-router.get('/', async (req, res) => {
+dotenv.config();
+
+cloudinary.config({
+  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+  api_key: process.env.CLOUDINARY_API_KEY,
+  api_secret: process.env.CLOUDINARY_API_SECRET,
+});
+
+const storage = new CloudinaryStorage({
+  cloudinary,
+  params: {
+    folder: "products",
+    allowed_formats: ["jpg", "jpeg", "png"],
+  },
+});
+
+const upload = multer({ storage });
+
+router.get("/", async (req, res) => {
   try {
     const products = await Product.find();
     res.json(products);
@@ -11,14 +33,44 @@ router.get('/', async (req, res) => {
   }
 });
 
-router.post('/', async (req, res) => {
-  const product = new Product(req.body);
+router.post("/", upload.single("image"), async (req, res) => {
+  const { name, description, price, stock } = req.body;
+  const image = req.file ? req.file.path : null;
+
+  if (!name || !description || !price || !stock) {
+    return res.status(400).json({ message: "Semua field wajib diisi." });
+  }
+
+  const product = new Product({ name, description, price, stock, image });
+
   try {
     const savedProduct = await product.save();
     res.status(201).json(savedProduct);
-    console.log(savedProduct)
   } catch (err) {
     res.status(400).json({ message: err.message });
+  }
+});
+
+router.delete("/:id", async (req, res) => {
+  const { id } = req.params;
+
+  try {
+    const product = await Product.findById(id);
+
+    if (!product) {
+      return res.json(404).json({ message: "Produk tidak ditemukan" });
+    }
+
+    if (product.image) {
+      const publicId = product.image.split("/").pop().split(".")[0];
+      await cloudinary.uploader.destroy(`products/${publicId}`);
+    }
+
+    await Product.findByIdAndDelete(id);
+
+    res.status(200).json({ message: "Produk berhasil dihapus." });
+  } catch (err) {
+    res.status(500).json({ message: err.message });
   }
 });
 

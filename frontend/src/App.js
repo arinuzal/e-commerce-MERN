@@ -12,6 +12,7 @@ import AboutUs from './components/AboutUs/AboutUs';
 import Company from './components/Company/Company';
 import JoinUs from './components/JoinUs/JoinUs';
 import Contact from './components/Contact/Contact';
+import Products from './components/Products/Products';
 import './App.css';
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
         <Route path="/register" element={<RegisterPage/>} />
         <Route path="/product/:id" element={<Product />} />
         <Route path="/promo" element={<Promo />} />
+        <Route path="/products" element={<Products />} />
         <Route path="/cart" element={<CartPage />} />
         <Route path="/checkout" element={<Checkout />} />
         <Route path='/about/our-story' element={<AboutUs/>} />
