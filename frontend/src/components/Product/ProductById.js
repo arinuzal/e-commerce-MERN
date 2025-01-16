@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-const Product = ({ product }) => {
+const ProductById = ({ product }) => {
   return (
     <Link to={`/product/${product._id}`}>
       <div className="flex justify-center items-center">
@@ -23,4 +23,4 @@ const Product = ({ product }) => {
   );
 };
 
-export default Product;
+export default ProductById;

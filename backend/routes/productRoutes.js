@@ -34,14 +34,14 @@ router.get("/", async (req, res) => {
 });
 
 router.post("/", upload.single("image"), async (req, res) => {
-  const { name, description, price, stock } = req.body;
+  const { name, description, price, category, stock } = req.body;
   const image = req.file ? req.file.path : null;
 
-  if (!name || !description || !price || !stock) {
+  if (!name || !description || !price || !category || !stock) {
     return res.status(400).json({ message: "Semua field wajib diisi." });
   }
 
-  const product = new Product({ name, description, price, stock, image });
+  const product = new Product({ name, description, price, category, stock, image });
 
   try {
     const savedProduct = await product.save();
@@ -75,15 +75,27 @@ router.delete("/:id", async (req, res) => {
 });
 
 router.get("/:id", async (req, res) => {
-  const { id } = req.params; 
+  const { id } = req.params;
   try {
-    const product = await Product.findById(id); 
+    const product = await Product.findById(id);
     if (!product) {
       return res.status(404).json({ message: "Produk tidak ditemukan" });
     }
     res.json(product);
   } catch (err) {
-    res.status(500).json({ message: "Terjadi kesalahan pada server", error: err.message });
+    res
+      .status(500)
+      .json({ message: "Terjadi kesalahan pada server", error: err.message });
+  }
+});
+
+router.get("/category/:category", async (req, res) => {
+  const { category } = req.params;
+  try {
+    const products = await Product.find({ category });
+    res.status(200).json(products);
+  } catch (err) {
+    res.status(500).json({ message: "Error fetching products by category", error: err.message });
   }
 });
 

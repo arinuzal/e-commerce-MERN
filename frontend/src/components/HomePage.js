@@ -10,18 +10,17 @@ import "swiper/css/scrollbar";
 
 import React, { useState, useEffect } from "react";
 import axios from "axios";
-import Product from "./Product";
 import MainNavbar from "./Navbar/MainNavbar";
+import ProductById from "./Product/ProductById";
+import ProductByCategory from "./Product/ProductByCategory";
 
 const HomePage = () => {
   const [products, setProducts] = useState([]);
-  console.log(products);
   useEffect(() => {
     const fetchProducts = async () => {
       try {
         const { data } = await axios.get("http://localhost:5000/api/products");
         setProducts(data);
-        console.log(data);
       } catch (err) {
         console.error("Error fetching products:", err);
       }
@@ -32,7 +31,7 @@ const HomePage = () => {
   return (
     <>
       <header>
-        <MainNavbar/>
+        <MainNavbar />
       </header>
       <main>
         <section className="pt-24 bg-gray-50">
@@ -70,36 +69,27 @@ const HomePage = () => {
         </section>
         <section className="p-12 bg-white">
           <h1 className="text-3xl font-bold text-blue-800 pb-4">Kategori</h1>
-          <div className="grid grid-cols-4 gap-6">
-            {["Handphone", "Komputer", "Fashion", "Elektronik"].map(
-              (kategori, idx) => (
-                <div
-                  key={idx}
-                  className="bg-gray-50 p-6 shadow-md rounded-lg hover:bg-blue-600 hover:text-white cursor-pointer transition duration-300"
-                >
-                  <h1 className="text-xl font-semibold">{kategori}</h1>
-                  <p>4 Products</p>
-                </div>
-              )
-            )}
-          </div>
+          {products.map((product, idx) => (
+          <ProductByCategory product={product}/>
+        ))}
         </section>
         <section className="p-12 bg-gray-50">
           <h1 className="text-3xl font-bold text-blue-800 pb-4">Rekomendasi</h1>
           <div className="grid grid-cols-4 gap-6">
-            {products.slice(0, 4).map(
-              (product, idx) => (
-                <div
-                  key={idx}
-                  className="relative bg-white p-6 shadow-md rounded-lg hover:shadow-xl cursor-pointer transition duration-300"
-                >
-                  <Product key={product._id} product={product}/>
-                </div>
-              )
-            )}
+            {products.slice(0, 4).map((product, idx) => (
+              <div
+                key={idx}
+                className="relative bg-white p-6 shadow-md rounded-lg hover:shadow-xl cursor-pointer transition duration-300"
+              >
+                <ProductById key={product._id} product={product} />
+              </div>
+            ))}
           </div>
           <div className="flex justify-center items-center pt-10">
-            <Link to="/products" className="bg-blue-800 text-white rounded-full py-2 px-6 font-bold hover:bg-blue-600">
+            <Link
+              to="/products"
+              className="bg-blue-800 text-white rounded-full py-2 px-6 font-bold hover:bg-blue-600"
+            >
               Lihat Semua Produk ▶️
             </Link>
           </div>

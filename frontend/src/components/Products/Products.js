@@ -1,8 +1,7 @@
-import { Link } from "react-router-dom";
-import Product from "../Product";
 import { useEffect, useState } from "react";
 import axios from "axios";
 import MainNavbar from "../Navbar/MainNavbar";
+import ProductById from "../Product/ProductById";
 
 const Products = () => {
   const [products, setProducts] = useState([]);
@@ -11,7 +10,6 @@ const Products = () => {
       try {
         const { data } = await axios.get("http://localhost:5000/api/products");
         setProducts(data);
-        console.log(data);
       } catch (err) {
         console.error("Error fetching products:", err);
       }
@@ -32,7 +30,7 @@ const Products = () => {
                 key={idx}
                 className="relative bg-white p-6 shadow-md rounded-lg hover:shadow-xl cursor-pointer transition duration-300"
               >
-                <Product key={product._id} product={product} />
+                <ProductById key={product._id} product={product} />
               </div>
             ))}
           </div>
