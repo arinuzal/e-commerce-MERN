@@ -10,7 +10,9 @@ const Category = () => {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const { data } = await axios.get(`http://localhost:5000/api/products/category/${category}`);
+        const { data } = await axios.get(
+          `http://localhost:5000/api/products/category/${category}`
+        );
         setProducts(data);
         console.log(data);
       } catch (err) {

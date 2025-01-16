@@ -69,9 +69,7 @@ const HomePage = () => {
         </section>
         <section className="p-12 bg-white">
           <h1 className="text-3xl font-bold text-blue-800 pb-4">Kategori</h1>
-          {products.map((product, idx) => (
-          <ProductByCategory product={product}/>
-        ))}
+          <ProductByCategory />
         </section>
         <section className="p-12 bg-gray-50">
           <h1 className="text-3xl font-bold text-blue-800 pb-4">Rekomendasi</h1>
