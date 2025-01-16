@@ -1,13 +1,24 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
 
 const Product = ({ product }) => {
   return (
-    <Link to={`/product/${product._id}`} className='flex  flex-col items-center' style={{ border: '1px solid #ccc', padding: '10px', margin: '10px' }}>
-      <img src={product.image} alt={product.name} style={{ width: '170px', height: '150px' }} />
-      <h3>{product.name}</h3>
-      <p>{product.description}</p>
-      <p>Rp.{product.price}</p>
+    <Link to={`/product/${product._id}`}>
+      <div className="flex justify-center items-center">
+      <img
+        src={product.image}
+        alt={product.name}
+        width={250}
+        height={250}
+        />
+        </div>
+      <h3 className="text-lg font-bold pb-4">{product.name}</h3>
+      {/* <p>{product.description}</p> */}
+      <div className="absolute bottom-2">
+        <p className="text-xl font-semibold text-blue-800">
+          Rp.{product.price}
+        </p>
+      </div>
     </Link>
   );
 };

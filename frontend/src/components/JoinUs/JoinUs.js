@@ -1,10 +1,10 @@
-import Navbar from "../Navbar/Navbar";
+import SecondNavbar from "../Navbar/SecondNavbar";
 
 const JoinUs = () => {
   return (
     <>
       <header>
-        <Navbar />
+        <SecondNavbar/>
       </header>
 
       <main>

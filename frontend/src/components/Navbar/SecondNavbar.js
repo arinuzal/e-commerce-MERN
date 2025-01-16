@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const Navbar = () => {
+const SecondNavbar = () => {
   return (
     <div className="fixed flex justify-between items-center bg-white p-4 w-full shadow-md">
       <Link
@@ -14,7 +14,9 @@ const Navbar = () => {
           width={40}
           height={40}
         />
-        <span className="font-bold">KlikStore</span>
+        <h1 className="font-bold">
+          <span className="text-blue-600">Klik</span>Store
+        </h1>
       </Link>
       <nav className="space-x-8 text-lg mr-8">
         <Link to="/" className="hover:text-blue-600">
@@ -36,4 +38,4 @@ const Navbar = () => {
     </div>
   );
 };
-export default Navbar;
+export default SecondNavbar;
