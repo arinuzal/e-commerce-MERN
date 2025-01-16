@@ -27,7 +27,7 @@ const MainNavbar = () => {
         </Link>
         <Link
           to="/promo"
-          className="border border-orange-500 bg-orange-100 text-orange-600 hover:bg-orange-500 hover:text-white rounded-lg p-2 px-3 font-semibold flex items-center gap-1"
+          className="border border-blue-500 text-blue-600 hover:bg-blue-500 hover:text-white rounded-lg p-1 px-3 font-semibold flex items-center gap-1"
         >
           <span>Promo</span>
           <span>🎉</span>
