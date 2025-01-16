@@ -3,7 +3,7 @@ import axios from "axios";
 import MainNavbar from "../Navbar/MainNavbar";
 import ProductById from "../Product/ProductById";
 
-const Products = () => {
+const AllProducts = () => {
   const [products, setProducts] = useState([]);
   useEffect(() => {
     const fetchProducts = async () => {
@@ -55,4 +55,4 @@ const Products = () => {
     </div>
   );
 };
-export default Products;
+export default AllProducts;

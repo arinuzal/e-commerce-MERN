@@ -11,9 +11,9 @@ import AboutUs from './components/AboutUs/AboutUs';
 import Company from './components/Company/Company';
 import JoinUs from './components/JoinUs/JoinUs';
 import Contact from './components/Contact/Contact';
-import Products from './components/Products/Products';
 import ProductByIdPage from './components/ProductByIdPage/ProductByIdPage';
-import Category from './components/Category/Category';
+import AllProducts from './components/AllProducts/AllProducts';
+import CategoryProduct from './components/CategoryProduct/CategoryProduct';
 import './App.css';
 
 function App() {
@@ -25,9 +25,9 @@ function App() {
         <Route path="/login" element={<LoginPage/>} />
         <Route path="/register" element={<RegisterPage/>} />
         <Route path="/product/:id" element={<ProductByIdPage/>} />
-        <Route path="/category/:category" element={<Category/>} />
+        <Route path="/category/:category" element={<CategoryProduct/>} />
         <Route path="/promo" element={<Promo />} />
-        <Route path="/products" element={<Products />} />
+        <Route path="/products" element={<AllProducts />} />
         <Route path="/cart" element={<CartPage />} />
         <Route path="/checkout" element={<Checkout />} />
         <Route path='/about/our-story' element={<AboutUs/>} />

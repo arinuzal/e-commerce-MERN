@@ -4,7 +4,7 @@ import MainNavbar from "../Navbar/MainNavbar";
 import ProductById from "../Product/ProductById";
 import { useParams } from "react-router-dom";
 
-const Category = () => {
+const CategoryProduct = () => {
   const { category } = useParams();
   const [products, setProducts] = useState([]);
   useEffect(() => {
@@ -60,4 +60,4 @@ const Category = () => {
     </div>
   );
 };
-export default Category;
+export default CategoryProduct;
